@@ -22,11 +22,26 @@
       "calorie_asterisk": false,
       "carico_asterisk": false,
       "zones": {
-        "vo2": { "pct": 1, "time": "00:50" },
-        "anaerobica": { "pct": 8, "time": "05:43" },
-        "aerobica": { "pct": 37, "time": "26:29" },
-        "intensiva": { "pct": 48, "time": "34:02" },
-        "leggera": { "pct": 3, "time": "02:36" }
+        "vo2": {
+          "pct": 1,
+          "time": "00:50"
+        },
+        "anaerobica": {
+          "pct": 8,
+          "time": "05:43"
+        },
+        "aerobica": {
+          "pct": 37,
+          "time": "26:29"
+        },
+        "intensiva": {
+          "pct": 48,
+          "time": "34:02"
+        },
+        "leggera": {
+          "pct": 3,
+          "time": "02:36"
+        }
       },
       "effetto_aerobico": 3.1,
       "effetto_aerobico_label": "Buono",
@@ -99,11 +114,26 @@
       "calorie_asterisk": false,
       "carico_asterisk": false,
       "zones": {
-        "vo2": { "pct": 0, "time": "00:00" },
-        "anaerobica": { "pct": 0, "time": "00:44" },
-        "aerobica": { "pct": 13, "time": "12:10" },
-        "intensiva": { "pct": 61, "time": "54:55" },
-        "leggera": { "pct": 23, "time": "20:57" }
+        "vo2": {
+          "pct": 0,
+          "time": "00:00"
+        },
+        "anaerobica": {
+          "pct": 0,
+          "time": "00:44"
+        },
+        "aerobica": {
+          "pct": 13,
+          "time": "12:10"
+        },
+        "intensiva": {
+          "pct": 61,
+          "time": "54:55"
+        },
+        "leggera": {
+          "pct": 23,
+          "time": "20:57"
+        }
       },
       "effetto_aerobico": 2.4,
       "effetto_aerobico_label": "Medio",
@@ -138,11 +168,26 @@
       "calorie_asterisk": false,
       "carico_asterisk": false,
       "zones": {
-        "vo2": { "pct": 6, "time": "03:17" },
-        "anaerobica": { "pct": 14, "time": "07:34" },
-        "aerobica": { "pct": 27, "time": "13:51" },
-        "intensiva": { "pct": 49, "time": "25:05" },
-        "leggera": { "pct": 1, "time": "00:44" }
+        "vo2": {
+          "pct": 6,
+          "time": "03:17"
+        },
+        "anaerobica": {
+          "pct": 14,
+          "time": "07:34"
+        },
+        "aerobica": {
+          "pct": 27,
+          "time": "13:51"
+        },
+        "intensiva": {
+          "pct": 49,
+          "time": "25:05"
+        },
+        "leggera": {
+          "pct": 1,
+          "time": "00:44"
+        }
       },
       "effetto_aerobico": 3.7,
       "effetto_aerobico_label": "Buono",
@@ -179,11 +224,26 @@
       "calorie_asterisk": true,
       "carico_asterisk": true,
       "zones": {
-        "vo2": { "pct": 0, "time": "00:03" },
-        "anaerobica": { "pct": 3, "time": "04:15" },
-        "aerobica": { "pct": 21, "time": "25:31" },
-        "intensiva": { "pct": 49, "time": "57:12" },
-        "leggera": { "pct": 25, "time": "29:22" }
+        "vo2": {
+          "pct": 0,
+          "time": "00:03"
+        },
+        "anaerobica": {
+          "pct": 3,
+          "time": "04:15"
+        },
+        "aerobica": {
+          "pct": 21,
+          "time": "25:31"
+        },
+        "intensiva": {
+          "pct": 49,
+          "time": "57:12"
+        },
+        "leggera": {
+          "pct": 25,
+          "time": "29:22"
+        }
       },
       "effetto_aerobico": 2.9,
       "effetto_aerobico_label": "Medio",
@@ -203,7 +263,10 @@
       "date": "2026-07-27",
       "time": "12:22",
       "datetime": "2026-07-27T12:22",
-      "schede": [1, 3],
+      "schede": [
+        1,
+        3
+      ],
       "scheda_label": "S1 + S3",
       "month": "2026-07",
       "durata_sec": 4940,
@@ -219,11 +282,26 @@
       "calorie_asterisk": false,
       "carico_asterisk": false,
       "zones": {
-        "vo2": { "pct": 0, "time": "00:00" },
-        "anaerobica": { "pct": 13, "time": "11:08" },
-        "aerobica": { "pct": 52, "time": "43:08" },
-        "intensiva": { "pct": 31, "time": "25:36" },
-        "leggera": { "pct": 2, "time": "02:25" }
+        "vo2": {
+          "pct": 0,
+          "time": "00:00"
+        },
+        "anaerobica": {
+          "pct": 13,
+          "time": "11:08"
+        },
+        "aerobica": {
+          "pct": 52,
+          "time": "43:08"
+        },
+        "intensiva": {
+          "pct": 31,
+          "time": "25:36"
+        },
+        "leggera": {
+          "pct": 2,
+          "time": "02:25"
+        }
       },
       "effetto_aerobico": 3.4,
       "effetto_aerobico_label": "Buono",
@@ -266,11 +344,26 @@
       "calorie_asterisk": false,
       "carico_asterisk": false,
       "zones": {
-        "vo2": { "pct": 0, "time": "00:00" },
-        "anaerobica": { "pct": 5, "time": "05:56" },
-        "aerobica": { "pct": 31, "time": "31:31" },
-        "intensiva": { "pct": 53, "time": "54:28" },
-        "leggera": { "pct": 9, "time": "09:14" }
+        "vo2": {
+          "pct": 0,
+          "time": "00:00"
+        },
+        "anaerobica": {
+          "pct": 5,
+          "time": "05:56"
+        },
+        "aerobica": {
+          "pct": 31,
+          "time": "31:31"
+        },
+        "intensiva": {
+          "pct": 53,
+          "time": "54:28"
+        },
+        "leggera": {
+          "pct": 9,
+          "time": "09:14"
+        }
       },
       "effetto_aerobico": 3.0,
       "effetto_aerobico_label": "Buono",
@@ -313,11 +406,26 @@
       "calorie_asterisk": false,
       "carico_asterisk": false,
       "zones": {
-        "vo2": { "pct": 0, "time": "00:00" },
-        "anaerobica": { "pct": 0, "time": "00:05" },
-        "aerobica": { "pct": 11, "time": "06:55" },
-        "intensiva": { "pct": 42, "time": "24:51" },
-        "leggera": { "pct": 40, "time": "23:39" }
+        "vo2": {
+          "pct": 0,
+          "time": "00:00"
+        },
+        "anaerobica": {
+          "pct": 0,
+          "time": "00:05"
+        },
+        "aerobica": {
+          "pct": 11,
+          "time": "06:55"
+        },
+        "intensiva": {
+          "pct": 42,
+          "time": "24:51"
+        },
+        "leggera": {
+          "pct": 40,
+          "time": "23:39"
+        }
       },
       "effetto_aerobico": 2.0,
       "effetto_aerobico_label": "Medio",
@@ -360,11 +468,26 @@
       "calorie_asterisk": false,
       "carico_asterisk": false,
       "zones": {
-        "vo2": { "pct": 1, "time": "01:01" },
-        "anaerobica": { "pct": 9, "time": "07:28" },
-        "aerobica": { "pct": 35, "time": "28:30" },
-        "intensiva": { "pct": 46, "time": "37:39" },
-        "leggera": { "pct": 7, "time": "06:29" }
+        "vo2": {
+          "pct": 1,
+          "time": "01:01"
+        },
+        "anaerobica": {
+          "pct": 9,
+          "time": "07:28"
+        },
+        "aerobica": {
+          "pct": 35,
+          "time": "28:30"
+        },
+        "intensiva": {
+          "pct": 46,
+          "time": "37:39"
+        },
+        "leggera": {
+          "pct": 7,
+          "time": "06:29"
+        }
       },
       "effetto_aerobico": 3.2,
       "effetto_aerobico_label": "Buono",
@@ -406,11 +529,26 @@
       "calorie_asterisk": false,
       "carico_asterisk": false,
       "zones": {
-        "vo2": { "pct": 0, "time": "00:00" },
-        "anaerobica": { "pct": 4, "time": "03:46" },
-        "aerobica": { "pct": 33, "time": "25:19" },
-        "intensiva": { "pct": 48, "time": "36:55" },
-        "leggera": { "pct": 12, "time": "09:32" }
+        "vo2": {
+          "pct": 0,
+          "time": "00:00"
+        },
+        "anaerobica": {
+          "pct": 4,
+          "time": "03:46"
+        },
+        "aerobica": {
+          "pct": 33,
+          "time": "25:19"
+        },
+        "intensiva": {
+          "pct": 48,
+          "time": "36:55"
+        },
+        "leggera": {
+          "pct": 12,
+          "time": "09:32"
+        }
       },
       "effetto_aerobico": 2.9,
       "effetto_aerobico_label": "Medio",
@@ -476,11 +614,26 @@
       "calorie_asterisk": false,
       "carico_asterisk": false,
       "zones": {
-        "vo2": { "pct": 0, "time": "00:00" },
-        "anaerobica": { "pct": 1, "time": "01:19" },
-        "aerobica": { "pct": 25, "time": "22:05" },
-        "intensiva": { "pct": 61, "time": "52:13" },
-        "leggera": { "pct": 9, "time": "08:11" }
+        "vo2": {
+          "pct": 0,
+          "time": "00:00"
+        },
+        "anaerobica": {
+          "pct": 1,
+          "time": "01:19"
+        },
+        "aerobica": {
+          "pct": 25,
+          "time": "22:05"
+        },
+        "intensiva": {
+          "pct": 61,
+          "time": "52:13"
+        },
+        "leggera": {
+          "pct": 9,
+          "time": "08:11"
+        }
       },
       "effetto_aerobico": 2.5,
       "effetto_aerobico_label": "Medio",
@@ -538,11 +691,26 @@
       "calorie_asterisk": false,
       "carico_asterisk": false,
       "zones": {
-        "vo2": { "pct": 0, "time": "00:10" },
-        "anaerobica": { "pct": 9, "time": "06:25" },
-        "aerobica": { "pct": 31, "time": "20:42" },
-        "intensiva": { "pct": 49, "time": "32:18" },
-        "leggera": { "pct": 8, "time": "05:51" }
+        "vo2": {
+          "pct": 0,
+          "time": "00:10"
+        },
+        "anaerobica": {
+          "pct": 9,
+          "time": "06:25"
+        },
+        "aerobica": {
+          "pct": 31,
+          "time": "20:42"
+        },
+        "intensiva": {
+          "pct": 49,
+          "time": "32:18"
+        },
+        "leggera": {
+          "pct": 8,
+          "time": "05:51"
+        }
       },
       "effetto_aerobico": 3.2,
       "effetto_aerobico_label": "Buono",
@@ -584,11 +752,26 @@
       "calorie_asterisk": false,
       "carico_asterisk": false,
       "zones": {
-        "vo2": { "pct": 0, "time": "00:00" },
-        "anaerobica": { "pct": 4, "time": "03:27" },
-        "aerobica": { "pct": 34, "time": "25:22" },
-        "intensiva": { "pct": 46, "time": "34:00" },
-        "leggera": { "pct": 14, "time": "10:20" }
+        "vo2": {
+          "pct": 0,
+          "time": "00:00"
+        },
+        "anaerobica": {
+          "pct": 4,
+          "time": "03:27"
+        },
+        "aerobica": {
+          "pct": 34,
+          "time": "25:22"
+        },
+        "intensiva": {
+          "pct": 46,
+          "time": "34:00"
+        },
+        "leggera": {
+          "pct": 14,
+          "time": "10:20"
+        }
       },
       "effetto_aerobico": 3.0,
       "effetto_aerobico_label": "Buono",
@@ -636,11 +819,26 @@
       "calorie_asterisk": false,
       "carico_asterisk": false,
       "zones": {
-        "vo2": { "pct": 0, "time": "00:00" },
-        "anaerobica": { "pct": 2, "time": "01:21" },
-        "aerobica": { "pct": 24, "time": "12:32" },
-        "intensiva": { "pct": 51, "time": "26:47" },
-        "leggera": { "pct": 21, "time": "11:08" }
+        "vo2": {
+          "pct": 0,
+          "time": "00:00"
+        },
+        "anaerobica": {
+          "pct": 2,
+          "time": "01:21"
+        },
+        "aerobica": {
+          "pct": 24,
+          "time": "12:32"
+        },
+        "intensiva": {
+          "pct": 51,
+          "time": "26:47"
+        },
+        "leggera": {
+          "pct": 21,
+          "time": "11:08"
+        }
       },
       "effetto_aerobico": 2.5,
       "effetto_aerobico_label": "Medio",
@@ -693,11 +891,26 @@
       "calorie_asterisk": false,
       "carico_asterisk": false,
       "zones": {
-        "vo2": { "pct": 1, "time": "01:17" },
-        "anaerobica": { "pct": 13, "time": "08:50" },
-        "aerobica": { "pct": 29, "time": "19:13" },
-        "intensiva": { "pct": 32, "time": "21:20" },
-        "leggera": { "pct": 9, "time": "06:27" }
+        "vo2": {
+          "pct": 1,
+          "time": "01:17"
+        },
+        "anaerobica": {
+          "pct": 13,
+          "time": "08:50"
+        },
+        "aerobica": {
+          "pct": 29,
+          "time": "19:13"
+        },
+        "intensiva": {
+          "pct": 32,
+          "time": "21:20"
+        },
+        "leggera": {
+          "pct": 9,
+          "time": "06:27"
+        }
       },
       "effetto_aerobico": 3.4,
       "effetto_aerobico_label": "Buono",
@@ -753,11 +966,26 @@
       "calorie_asterisk": false,
       "carico_asterisk": false,
       "zones": {
-        "vo2": { "pct": 0, "time": "00:00" },
-        "anaerobica": { "pct": 4, "time": "02:54" },
-        "aerobica": { "pct": 44, "time": "28:00" },
-        "intensiva": { "pct": 45, "time": "28:56" },
-        "leggera": { "pct": 5, "time": "03:25" }
+        "vo2": {
+          "pct": 0,
+          "time": "00:00"
+        },
+        "anaerobica": {
+          "pct": 4,
+          "time": "02:54"
+        },
+        "aerobica": {
+          "pct": 44,
+          "time": "28:00"
+        },
+        "intensiva": {
+          "pct": 45,
+          "time": "28:56"
+        },
+        "leggera": {
+          "pct": 5,
+          "time": "03:25"
+        }
       },
       "effetto_aerobico": 3.1,
       "effetto_aerobico_label": "Buono",
@@ -2171,11 +2399,26 @@
         "vo2max": 0
       },
       "zones": {
-        "vo2": { "pct": 0, "time": "00:00" },
-        "anaerobica": { "pct": 10, "time": "02:06" },
-        "aerobica": { "pct": 76, "time": "16:00" },
-        "intensiva": { "pct": 13, "time": "02:52" },
-        "leggera": { "pct": 0, "time": "00:00" }
+        "vo2": {
+          "pct": 0,
+          "time": "00:00"
+        },
+        "anaerobica": {
+          "pct": 10,
+          "time": "02:06"
+        },
+        "aerobica": {
+          "pct": 76,
+          "time": "16:00"
+        },
+        "intensiva": {
+          "pct": 13,
+          "time": "02:52"
+        },
+        "leggera": {
+          "pct": 0,
+          "time": "00:00"
+        }
       },
       "effect": {
         "aerobic": 2.4,
@@ -2184,8 +2427,18 @@
         "anaerobic_label": "Nessun effetto"
       },
       "splits": [
-        { "km": 1, "passo": "13:40", "fc": 125, "tempo": "13:40" },
-        { "km": 0.3, "passo": "23:42", "fc": 122, "tempo": "21:00" }
+        {
+          "km": 1,
+          "passo": "13:40",
+          "fc": 125,
+          "tempo": "13:40"
+        },
+        {
+          "km": 0.3,
+          "passo": "23:42",
+          "fc": 122,
+          "tempo": "21:00"
+        }
       ],
       "readiness": {
         "sleep_score": 42,
@@ -2200,7 +2453,10 @@
         "sleep_regularity_pct": 50,
         "sleep_bedtime": "01:27",
         "sleep_wake_time": "03:05",
-        "sleep_naps": ["0:19", "0:49"],
+        "sleep_naps": [
+          "0:19",
+          "0:49"
+        ],
         "sleep_hr_night": 55,
         "hrv": 38,
         "hrv_label": "Buono",
@@ -2255,11 +2511,26 @@
         "vo2max": 0
       },
       "zones": {
-        "vo2": { "pct": 0, "time": "00:00" },
-        "anaerobica": { "pct": 74, "time": "12:01" },
-        "aerobica": { "pct": 25, "time": "04:11" },
-        "intensiva": { "pct": 0, "time": "00:00" },
-        "leggera": { "pct": 0, "time": "00:00" }
+        "vo2": {
+          "pct": 0,
+          "time": "00:00"
+        },
+        "anaerobica": {
+          "pct": 74,
+          "time": "12:01"
+        },
+        "aerobica": {
+          "pct": 25,
+          "time": "04:11"
+        },
+        "intensiva": {
+          "pct": 0,
+          "time": "00:00"
+        },
+        "leggera": {
+          "pct": 0,
+          "time": "00:00"
+        }
       },
       "effect": {
         "aerobic": 2.6,
@@ -2268,8 +2539,18 @@
         "anaerobic_label": "Nessun effetto"
       },
       "splits": [
-        { "km": 1, "passo": "14:11", "fc": 133, "tempo": "14:11" },
-        { "km": 0.14, "passo": "13:43", "fc": 133, "tempo": "16:15" }
+        {
+          "km": 1,
+          "passo": "14:11",
+          "fc": 133,
+          "tempo": "14:11"
+        },
+        {
+          "km": 0.14,
+          "passo": "13:43",
+          "fc": 133,
+          "tempo": "16:15"
+        }
       ],
       "readiness": {
         "sleep_score": 62,
@@ -3045,6 +3326,88 @@
         "anaerobic_label": "Buono"
       },
       "note": "Lunedì 23 novembre 13:12, 18 serie in 52:33,51. A1 settimana 13 attribuito in continuità con i lunedì precedenti e la mappa muscolare (petto, dorsali, spalle), non letto in Zepp. Carico 158, FC 127/158, 503 kcal, effetto aerobico 3,6 e anaerobico 3,4. Esercizi, ripetizioni, kg, RPE, sensazioni, sonno, HRV e TSB non riportati."
+    },
+    {
+      "id": "2026-11-25-b1",
+      "date": "2026-11-25",
+      "time": "13:08",
+      "datetime": "2026-11-25T13:08",
+      "codice": "B1",
+      "blocco": 1,
+      "scheda": 2,
+      "month": "2026-11",
+      "durata": "00:57:19",
+      "durata_sec": 3439,
+      "durata_device": "00:57:19.29",
+      "tempo_totale": "00:57:19.29",
+      "recupero": "40:22",
+      "recupero_sec": 2422,
+      "gruppi": 25,
+      "fc_media": 113,
+      "fc_max": 151,
+      "calorie": 453,
+      "carico": 89,
+      "duration_corrected": false,
+      "partial": false,
+      "zones": {
+        "leggera": {
+          "pct": 13,
+          "time": "07:56"
+        },
+        "intensiva": {
+          "pct": 42,
+          "time": "24:17"
+        },
+        "aerobica": {
+          "pct": 23,
+          "time": "13:33"
+        },
+        "anaerobica": {
+          "pct": 18,
+          "time": "10:36"
+        },
+        "vo2": {
+          "pct": 0,
+          "time": "00:14"
+        }
+      },
+      "zones_min": {
+        "leggera": 7.933333333333334,
+        "intensiva": 24.28333333333333,
+        "aerobica": 13.55,
+        "anaerobica": 10.6,
+        "vo2max": 0.23333333333333334
+      },
+      "effect": {
+        "aerobic": 3.1,
+        "aerobic_label": "Buono",
+        "anaerobic": 2.6,
+        "anaerobic_label": "Medio"
+      },
+      "readiness": {
+        "sleep_score": 87,
+        "sleep_score_label": "Buono",
+        "sleep_duration": "7:43",
+        "sleep_duration_label": "Ottimale",
+        "sleep_deep": "1:35",
+        "sleep_rem": "1:47",
+        "sleep_regularity_pct": 73,
+        "sleep_bedtime": "23:22",
+        "sleep_wake_time": "07:51",
+        "hrv_ms": 42,
+        "hrv_baseline_ms": 38,
+        "resting_hr": 51,
+        "sleep_hr_night": 53,
+        "hybridcharge_wake": 82,
+        "hybridcharge_evening": 27,
+        "tsb": -3.0,
+        "tsb_label": "Bilanciato",
+        "fitness_ctl": 34.0,
+        "fatigue_atl": 37.0,
+        "strain": 91,
+        "strain_goal": 89
+      },
+      "note": "Mercoledì 25 novembre 13:08, 25 serie in 57:19,29. B1 settimana 13 attribuito in continuità con i mercoledì precedenti (gambe e braccia) e dalla mappa muscolare (femorali e bicipiti/avambracci primari, glutei e lombari secondari). Settimana di scarico completo del Blocco 1. Carico 89, FC 113/151, 453 kcal; zone: intensiva 42%, aerobica 23%, anaerobica 18%. Effetto aerobico 3,1 Buono, anaerobico 2,6 Medio. Sonno 7:43 (score 87), HRV 42 su baseline 38, FC riposo 51, HybridCharge 82->27, TSB -3 Bilanciato. Esercizi, ripetizioni, kg, RPE e sensazioni non disponibili: tabella Zepp con 25 registri vuoti. Radar senza punteggi numerici."
     }
   ]
 }
