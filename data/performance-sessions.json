@@ -3408,6 +3408,19 @@
         "strain_goal": 89
       },
       "note": "Mercoledì 25 novembre 13:08, 25 serie in 57:19,29. B1 settimana 13 attribuito in continuità con i mercoledì precedenti (gambe e braccia) e dalla mappa muscolare (femorali e bicipiti/avambracci primari, glutei e lombari secondari). Settimana di scarico completo del Blocco 1. Carico 89, FC 113/151, 453 kcal; zone: intensiva 42%, aerobica 23%, anaerobica 18%. Effetto aerobico 3,1 Buono, anaerobico 2,6 Medio. Sonno 7:43 (score 87), HRV 42 su baseline 38, FC riposo 51, HybridCharge 82->27, TSB -3 Bilanciato. Esercizi, ripetizioni, kg, RPE e sensazioni non disponibili: tabella Zepp con 25 registri vuoti. Radar senza punteggi numerici."
+    },
+    {
+      "id": "2026-11-27-a2",
+      "date": "2026-11-27",
+      "time": "16:04",
+      "datetime": "2026-11-27T16:04",
+      "codice": "A2",
+      "blocco": 1,
+      "scheda": 1,
+      "month": "2026-11",
+      "durata": "01:02:38",
+      "gruppi": 28,
+      "calorie": 568
     }
   ]
 }
