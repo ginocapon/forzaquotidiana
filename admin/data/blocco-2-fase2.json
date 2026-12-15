@@ -8,8 +8,8 @@
   "settimane": 13,
   "frequenza": "4 allenamenti/settimana",
   "durataSeduta": "90-100 minuti",
-  "guida": "Blocco forza (PI: si progetta dal picco indietro). Rotazione vs Blocco 1: panca piana (A1), squat mp * (B1), lat neutra * (A2), trap bar * (B2). Fondamentali *: sett. 11–12 = **4 rep** a carico massimo del blocco. Accessori 6–8. Deload sett. 13 prima di Fase 3 (8 rep).",
-  "schedaIntro": "4 allenamenti/settimana (A1, B1, A2, B2). Unico mesociclo con kg massimi sui * — picco **4 rep** sett. 11–12 (PI forza). RIR 1–2, recuperi 150–180 s sui fondamentali.",
+  "guida": "Blocco forza (PI: si progetta dal picco indietro). Rotazione vs Blocco 1: panca piana (A1), squat mp * (B1), lat neutra * (A2), trap bar * (B2). Fondamentali * gambe: sett. 11–12 = **4 rep** a carico massimo del blocco. Fondamentali * parte alta (panca piana A1, lat neutra A2): sempre 6 rep. Accessori 6–8. Deload sett. 13 prima di Fase 3 (8 rep).",
+  "schedaIntro": "4 allenamenti/settimana (A1, B1, A2, B2). Unico mesociclo con kg massimi sui * — picco **4 rep** sett. 11–12 solo sui * gambe (PI forza); parte alta sempre 6 rep. RIR 1–2, recuperi 150–180 s sui fondamentali.",
   "rotazioneDaFase1": "~30% esercizi sostituiti · fondamentali * cambiati su A1, B1, A2",
   "periodizzazione": [
     {
@@ -28,19 +28,19 @@
       "fase": "Transizione forza",
       "settimane": "7-8",
       "rir": "2",
-      "obiettivo": "5–6 rep sui *"
+      "obiettivo": "5–6 rep sui * gambe · 6 rep parte alta"
     },
     {
       "fase": "Forza",
       "settimane": "9-10",
       "rir": "1-2",
-      "obiettivo": "5 rep sui * · kg in salita"
+      "obiettivo": "5 rep sui * gambe · 6 rep parte alta · kg in salita"
     },
     {
       "fase": "Picco forza",
       "settimane": "11-12",
       "rir": "1-2",
-      "obiettivo": "**4 rep** sui * · carico massimo blocco (PI)"
+      "obiettivo": "**4 rep** sui * gambe · 6 rep parte alta · carico massimo blocco (PI)"
     },
     {
       "fase": "Deload",
@@ -82,15 +82,15 @@
       "Progressione sui *"
     ],
     "sett7_8": [
-      "RIR 2 · 5–6 rep sui *",
+      "RIR 2 · 5–6 rep sui * gambe · 6 rep parte alta",
       "Recuperi 150–180 s sui fondamentali"
     ],
     "sett9_10": [
-      "RIR 1-2 · **5 rep** sui *",
+      "RIR 1-2 · **5 rep** sui * gambe · 6 rep parte alta",
       "Aumenta kg se completi tutte le serie col RIR target"
     ],
     "sett11_12": [
-      "RIR 1-2 · **4 rep** sui * (picco PI)",
+      "RIR 1-2 · **4 rep** sui * gambe (picco PI) · 6 rep parte alta",
       "Ultima serie * a RIR 0–1 se tecnica OK",
       "Carico massimo dell’anno sui fondamentali"
     ],
@@ -110,11 +110,11 @@
     "glutei": 11,
     "polpacci": 16,
     "bicipitiDiretti": 7,
-    "note": "Petto 2×/settimana: A1 piana * + chest press · A2 inclinata manubri 4×6-8. Fondamentali *: piana A1, squat mp B1, lat neutra A2, trap bar B2. Picco 4 rep sett. 11–12."
+    "note": "Petto 2×/settimana: A1 piana * + chest press · A2 inclinata manubri 4×6-8. Fondamentali *: piana A1, squat mp B1, lat neutra A2, trap bar B2. Picco 4 rep sett. 11–12 solo gambe; parte alta sempre 6 rep."
   },
   "guidaOperativa": {
     "titolo": "Metodo Blocco 2 — tensione, forza, rotazione",
-    "sintesi": "Unico mesociclo annuale con carichi alti sui * (PI forza: rep ↓ kg ↑). Fondamentali *: 6 (sett. 1–6) → 5–6 (7–8) → 5 (9–10) → **4 rep** (11–12 picco). Accessori 6–8. Deload sett. 13.",
+    "sintesi": "Unico mesociclo annuale con carichi alti sui * (PI forza: rep ↓ kg ↑). Fondamentali * gambe: 6 (sett. 1–6) → 5–6 (7–8) → 5 (9–10) → **4 rep** (11–12 picco). Fondamentali * parte alta: sempre 6 rep. Accessori 6–8. Deload sett. 13.",
     "distribuzioneSettimanale": {
       "schema": "Upper / Lower alternato · 4 giorni + 3 riposi",
       "consigliata": [
@@ -225,19 +225,19 @@
         "settimane": "7-8",
         "intensita": "RIR 2",
         "volume": "100%",
-        "nota": "Transizione 5–6"
+        "nota": "Transizione 5–6 gambe · 6 parte alta"
       },
       {
         "settimane": "9-10",
         "intensita": "RIR 1-2",
         "volume": "100%",
-        "nota": "Forza 5 rep"
+        "nota": "Forza 5 rep gambe · 6 parte alta"
       },
       {
         "settimane": "11-12",
         "intensita": "RIR 1-2",
         "volume": "100%",
-        "nota": "Picco **4 rep** (PI)"
+        "nota": "Picco **4 rep** gambe (PI) · 6 parte alta"
       },
       {
         "settimane": "13",
@@ -379,7 +379,7 @@
           "nome": "Panca piana con bilanciere",
           "gruppo": "Petto",
           "serie": 4,
-          "ripetizioni": "6 (sett. 1–6) → 5-6 (sett. 7–8) → 5 (sett. 9–10) → 4 (sett. 11–12) · sett. 13 deload",
+          "ripetizioni": "6 (sett. 1–12) · sett. 13 deload",
           "tempo": "3-1-X-1",
           "recupero": "180 sec",
           "progressione": "Progressione principale *",
@@ -719,7 +719,7 @@
           "nome": "Lat machine presa neutra",
           "gruppo": "Schiena",
           "serie": 4,
-          "ripetizioni": "6 (sett. 1–6) → 5-6 (sett. 7–8) → 5 (sett. 9–10) → 4 (sett. 11–12) · sett. 13 deload",
+          "ripetizioni": "6 (sett. 1–12) · sett. 13 deload",
           "tempo": "3-1-X-1",
           "recupero": "150 sec",
           "progressione": "Progressione principale *",
@@ -1782,12 +1782,12 @@
       "id": "sett-7-8",
       "label": "Transizione · sett. 7–8",
       "settimane": "7-8",
-      "repFondamentali": "5-6",
+      "repFondamentali": "5-6 gambe · 6 parte alta",
       "rir": "2",
-      "sintesi": "Passaggio verso la forza: fondamentali * a 5–6 rep, recuperi 150–180 s.",
+      "sintesi": "Passaggio verso la forza: fondamentali * gambe a 5–6 rep, parte alta sempre 6 rep, recuperi 150–180 s.",
       "regoleBlocco": {
         "sett7_8": [
-          "RIR 2 · 5–6 rep sui *",
+          "RIR 2 · 5–6 rep sui * gambe · 6 rep parte alta",
           "Recuperi 150–180 s sui fondamentali"
         ]
       },
@@ -1822,7 +1822,7 @@
               "nome": "Panca piana con bilanciere",
               "gruppo": "Petto",
               "serie": 4,
-              "ripetizioni": "5-6",
+              "ripetizioni": "6",
               "tempo": "3-1-X-1",
               "recupero": "180 sec",
               "progressione": "Progressione principale *",
@@ -2162,7 +2162,7 @@
               "nome": "Lat machine presa neutra",
               "gruppo": "Schiena",
               "serie": 4,
-              "ripetizioni": "5-6",
+              "ripetizioni": "6",
               "tempo": "3-1-X-1",
               "recupero": "150 sec",
               "progressione": "Progressione principale *",
@@ -2501,12 +2501,12 @@
       "id": "sett-9-10",
       "label": "Forza · sett. 9–10",
       "settimane": "9-10",
-      "repFondamentali": "5",
+      "repFondamentali": "5 gambe · 6 parte alta",
       "rir": "1-2",
-      "sintesi": "Forza intermedia: 5 rep sui * · aumenta kg se completi tutte le serie col RIR target.",
+      "sintesi": "Forza intermedia: 5 rep sui * gambe, 6 rep parte alta · aumenta kg se completi tutte le serie col RIR target.",
       "regoleBlocco": {
         "sett9_10": [
-          "RIR 1-2 · **5 rep** sui *",
+          "RIR 1-2 · **5 rep** sui * gambe · 6 rep parte alta",
           "Aumenta kg se completi tutte le serie col RIR target"
         ]
       },
@@ -2541,7 +2541,7 @@
               "nome": "Panca piana con bilanciere",
               "gruppo": "Petto",
               "serie": 4,
-              "ripetizioni": "5",
+              "ripetizioni": "6",
               "tempo": "3-1-X-1",
               "recupero": "180 sec",
               "progressione": "Progressione principale *",
@@ -2881,7 +2881,7 @@
               "nome": "Lat machine presa neutra",
               "gruppo": "Schiena",
               "serie": 4,
-              "ripetizioni": "5",
+              "ripetizioni": "6",
               "tempo": "3-1-X-1",
               "recupero": "150 sec",
               "progressione": "Progressione principale *",
@@ -3220,12 +3220,12 @@
       "id": "sett-11-12",
       "label": "Picco forza · sett. 11–12",
       "settimane": "11-12",
-      "repFondamentali": "4",
+      "repFondamentali": "4 gambe · 6 parte alta",
       "rir": "1-2",
-      "sintesi": "Picco PI: **4 rep** sui * a carico massimo del blocco. Ultima serie * opz. RIR 0–1.",
+      "sintesi": "Picco PI: **4 rep** sui * gambe a carico massimo del blocco; parte alta sempre 6 rep. Ultima serie * gambe opz. RIR 0–1.",
       "regoleBlocco": {
         "sett11_12": [
-          "RIR 1-2 · **4 rep** sui * (picco PI)",
+          "RIR 1-2 · **4 rep** sui * gambe (picco PI) · 6 rep parte alta",
           "Ultima serie * a RIR 0–1 se tecnica OK",
           "Carico massimo dell’anno sui fondamentali"
         ]
@@ -3261,7 +3261,7 @@
               "nome": "Panca piana con bilanciere",
               "gruppo": "Petto",
               "serie": 4,
-              "ripetizioni": "4",
+              "ripetizioni": "6",
               "tempo": "3-1-X-1",
               "recupero": "180 sec",
               "progressione": "Progressione principale *",
@@ -3601,7 +3601,7 @@
               "nome": "Lat machine presa neutra",
               "gruppo": "Schiena",
               "serie": 4,
-              "ripetizioni": "4",
+              "ripetizioni": "6",
               "tempo": "3-1-X-1",
               "recupero": "150 sec",
               "progressione": "Progressione principale *",
