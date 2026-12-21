@@ -3487,6 +3487,389 @@
       "month": "2026-12",
       "durata": "02:38:42",
       "calorie": 1013
+    },
+    {
+      "id": "2026-12-10-b1",
+      "date": "2026-12-10",
+      "time": "11:31",
+      "datetime": "2026-12-10T11:31",
+      "codice": "B1",
+      "blocco": 1,
+      "month": "2026-12",
+      "durata": "01:15:45",
+      "durata_sec": 4545,
+      "recupero": "00:57:16,64",
+      "recupero_sec": 3436,
+      "gruppi": 26,
+      "fc_media": 119,
+      "fc_max": 150,
+      "calorie": 648,
+      "carico": 106,
+      "partial": false,
+      "zones": {
+        "vo2": {
+          "pct": 0,
+          "time": "00:41"
+        },
+        "anaerobica": {
+          "pct": 15,
+          "time": "11:25"
+        },
+        "aerobica": {
+          "pct": 45,
+          "time": "34:25"
+        },
+        "intensiva": {
+          "pct": 35,
+          "time": "26:52"
+        },
+        "leggera": {
+          "pct": 3,
+          "time": "02:19"
+        }
+      },
+      "effect": {
+        "aerobic": 3.1,
+        "aerobic_label": "Buono",
+        "anaerobic": 2.3,
+        "anaerobic_label": "Medio"
+      }
+    },
+    {
+      "id": "2026-12-11-a2",
+      "date": "2026-12-11",
+      "time": "14:40",
+      "datetime": "2026-12-11T14:40",
+      "codice": "A2",
+      "blocco": 1,
+      "month": "2026-12",
+      "durata": "00:56:17",
+      "durata_sec": 3377,
+      "recupero": "00:45:07,73",
+      "recupero_sec": 2707,
+      "gruppi": 22,
+      "fc_media": 129,
+      "fc_max": 159,
+      "calorie": 549,
+      "carico": 185,
+      "partial": false,
+      "zones": {
+        "vo2": {
+          "pct": 5,
+          "time": "03:00"
+        },
+        "anaerobica": {
+          "pct": 39,
+          "time": "22:00"
+        },
+        "aerobica": {
+          "pct": 43,
+          "time": "24:37"
+        },
+        "intensiva": {
+          "pct": 11,
+          "time": "06:24"
+        },
+        "leggera": {
+          "pct": 0,
+          "time": "00:14"
+        }
+      },
+      "effect": {
+        "aerobic": 3.7,
+        "aerobic_label": "Buono",
+        "anaerobic": 3.5,
+        "anaerobic_label": "Buono"
+      }
+    },
+    {
+      "id": "2026-12-12-b2",
+      "date": "2026-12-12",
+      "time": "11:44",
+      "datetime": "2026-12-12T11:44",
+      "codice": "B2",
+      "blocco": 1,
+      "month": "2026-12",
+      "durata": "01:18:10",
+      "durata_sec": 4690,
+      "recupero": "01:06:08,54",
+      "recupero_sec": 3968,
+      "gruppi": 24,
+      "fc_media": 114,
+      "fc_max": 157,
+      "calorie": 620,
+      "carico": 92,
+      "partial": false,
+      "zones": {
+        "vo2": {
+          "pct": 1,
+          "time": "01:11"
+        },
+        "anaerobica": {
+          "pct": 9,
+          "time": "07:24"
+        },
+        "aerobica": {
+          "pct": 31,
+          "time": "24:44"
+        },
+        "intensiva": {
+          "pct": 48,
+          "time": "38:13"
+        },
+        "leggera": {
+          "pct": 8,
+          "time": "06:30"
+        }
+      },
+      "effect": {
+        "aerobic": 3.0,
+        "aerobic_label": "Buono",
+        "anaerobic": 2.8,
+        "anaerobic_label": "Medio"
+      },
+      "durata_device": "01:18:10.01"
+    },
+    {
+      "id": "2026-12-14-a1",
+      "date": "2026-12-14",
+      "time": "13:03",
+      "datetime": "2026-12-14T13:03",
+      "codice": "A1",
+      "blocco": 1,
+      "month": "2026-12",
+      "durata": "01:08:59",
+      "durata_sec": 4139,
+      "recupero": "00:50:46,14",
+      "recupero_sec": 3046,
+      "gruppi": 22,
+      "fc_media": 105,
+      "fc_max": 156,
+      "calorie": 472,
+      "carico": 58,
+      "partial": false,
+      "zones": {
+        "vo2": {
+          "pct": 0,
+          "time": "00:05"
+        },
+        "anaerobica": {
+          "pct": 7,
+          "time": "04:57"
+        },
+        "aerobica": {
+          "pct": 19,
+          "time": "13:33"
+        },
+        "intensiva": {
+          "pct": 34,
+          "time": "23:49"
+        },
+        "leggera": {
+          "pct": 34,
+          "time": "23:49"
+        }
+      },
+      "effect": {
+        "aerobic": 2.5,
+        "aerobic_label": "Medio",
+        "anaerobic": 2.5,
+        "anaerobic_label": "Medio"
+      },
+      "durata_device": "01:08:59.04"
+    },
+    {
+      "id": "2026-12-16-b1",
+      "date": "2026-12-16",
+      "time": "13:00",
+      "datetime": "2026-12-16T13:00",
+      "codice": "B1",
+      "blocco": 1,
+      "month": "2026-12",
+      "durata": "02:08:45",
+      "durata_sec": 7725,
+      "recupero": "00:59:03,28",
+      "recupero_sec": 3543,
+      "gruppi": 25,
+      "fc_media": 114,
+      "fc_max": 155,
+      "calorie": 1034,
+      "carico": 127,
+      "partial": false,
+      "zones": {
+        "vo2": {
+          "pct": 1,
+          "time": "01:21"
+        },
+        "anaerobica": {
+          "pct": 10,
+          "time": "13:46"
+        },
+        "aerobica": {
+          "pct": 31,
+          "time": "40:59"
+        },
+        "intensiva": {
+          "pct": 49,
+          "time": "01:03:12"
+        },
+        "leggera": {
+          "pct": 7,
+          "time": "09:03"
+        }
+      },
+      "effect": {
+        "aerobic": 3.3,
+        "aerobic_label": "Buono",
+        "anaerobic": 3.1,
+        "anaerobic_label": "Buono"
+      },
+      "durata_device": "02:08:43.29"
+    },
+    {
+      "id": "2026-12-18-a2",
+      "date": "2026-12-18",
+      "time": "16:14",
+      "datetime": "2026-12-18T16:14",
+      "codice": "A2",
+      "blocco": 1,
+      "month": "2026-12",
+      "durata": "01:10:26",
+      "durata_sec": 4226,
+      "recupero": "00:56:52,71",
+      "recupero_sec": 3412,
+      "gruppi": 20,
+      "fc_media": 106,
+      "fc_max": 144,
+      "calorie": 496,
+      "carico": 59,
+      "partial": false,
+      "zones": {
+        "vo2": {
+          "pct": 0,
+          "time": "00:00"
+        },
+        "anaerobica": {
+          "pct": 3,
+          "time": "02:18"
+        },
+        "aerobica": {
+          "pct": 23,
+          "time": "16:25"
+        },
+        "intensiva": {
+          "pct": 43,
+          "time": "30:39"
+        },
+        "leggera": {
+          "pct": 28,
+          "time": "20:03"
+        }
+      },
+      "effect": {
+        "aerobic": 2.5,
+        "aerobic_label": "Medio",
+        "anaerobic": 2.5,
+        "anaerobic_label": "Medio"
+      },
+      "durata_device": "01:09:50.35"
+    },
+    {
+      "id": "2026-12-19-b2",
+      "date": "2026-12-19",
+      "time": "11:58",
+      "datetime": "2026-12-19T11:58",
+      "codice": "B2",
+      "blocco": 1,
+      "month": "2026-12",
+      "durata": "04:06:57",
+      "durata_sec": 14817,
+      "recupero": "01:09:52,02",
+      "recupero_sec": 4192,
+      "gruppi": 25,
+      "fc_media": 93,
+      "fc_max": 149,
+      "calorie": 1363,
+      "carico": 83,
+      "partial": true,
+      "zones": {
+        "vo2": {
+          "pct": 0,
+          "time": "00:01"
+        },
+        "anaerobica": {
+          "pct": 3,
+          "time": "09:36"
+        },
+        "aerobica": {
+          "pct": 9,
+          "time": "22:39"
+        },
+        "intensiva": {
+          "pct": 26,
+          "time": "01:05:55"
+        },
+        "leggera": {
+          "pct": 22,
+          "time": "54:55"
+        }
+      },
+      "effect": {
+        "aerobic": 2.9,
+        "aerobic_label": "Medio",
+        "anaerobic": 3.2,
+        "anaerobic_label": "Buono"
+      },
+      "durata_device": "04:06:57.61",
+      "note": "Durata Zepp anomala: durata effettiva sotto carico sconosciuta. Esclusa dalle medie di durata e dal modello di carico."
+    },
+    {
+      "id": "2026-12-21-a1",
+      "date": "2026-12-21",
+      "time": "12:55",
+      "datetime": "2026-12-21T12:55",
+      "codice": "A1",
+      "blocco": 1,
+      "month": "2026-12",
+      "durata": "01:44:14",
+      "durata_sec": 6254,
+      "recupero": "01:00:38,42",
+      "recupero_sec": 3638,
+      "gruppi": 22,
+      "fc_media": 109,
+      "fc_max": 147,
+      "calorie": 774,
+      "carico": 92,
+      "partial": false,
+      "zones": {
+        "vo2": {
+          "pct": 0,
+          "time": "00:13"
+        },
+        "anaerobica": {
+          "pct": 9,
+          "time": "10:20"
+        },
+        "aerobica": {
+          "pct": 26,
+          "time": "27:11"
+        },
+        "intensiva": {
+          "pct": 40,
+          "time": "41:48"
+        },
+        "leggera": {
+          "pct": 21,
+          "time": "22:44"
+        }
+      },
+      "effect": {
+        "aerobic": 3.1,
+        "aerobic_label": "Buono",
+        "anaerobic": 2.7,
+        "anaerobic_label": "Medio"
+      },
+      "durata_device": "01:43:46.42"
     }
   ]
 }
