@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-10-02",
+  "generated": "2026-12-21",
   "window_size": 8,
   "cluster_cap": 2,
   "mix_rule": {
@@ -10,8 +10,8 @@
     "per_week": 3
   },
   "site_snapshot": {
-    "diario_catalog_count": 36,
-    "sessions_documented": 38,
+    "diario_catalog_count": 37,
+    "sessions_documented": 65,
     "site_stats_updated": "2026-10-02"
   },
   "tone_balance_last_window": {
@@ -20,14 +20,25 @@
     "riflessione": 1
   },
   "cluster_saturation": {
+    "tecnico-natural": 2,
     "riflessione-vita": 1,
     "tecnico-recupero": 1,
     "tecnico-cardio": 1,
-    "tecnico-natural": 1,
     "goliardia-culturismo": 2,
-    "tecnico-bodybuilding": 2
+    "tecnico-bodybuilding": 1
   },
   "recent": [
+    {
+      "slug": "serie-per-seduta-cosa-dice-lo-studio-2026",
+      "published_date": "2026-12-21",
+      "tone": "tecnico",
+      "tone_label": "Tecnico",
+      "cluster": "tecnico-natural",
+      "kw_primary": null,
+      "intent": null,
+      "fiction": false,
+      "source": "index"
+    },
     {
       "slug": "camminare-giorni-senza-pesi-57-anni",
       "published_date": "2026-10-02",
@@ -104,21 +115,10 @@
       "intent": "Timeline gara natural maturo — differenza prep vs ipertrofia lunga, numeri verificati",
       "fiction": false,
       "source": "queue+index"
-    },
-    {
-      "slug": "first-show-prep-timeline-57-anni",
-      "published_date": "2026-09-18",
-      "tone": "tecnico",
-      "tone_label": "Tecnico",
-      "cluster": "tecnico-bodybuilding",
-      "kw_primary": "first show prep timeline",
-      "intent": "Prima gara e prep a 40+ settimane — lettura matura per natural over 50, zero prescrizione",
-      "fiction": false,
-      "source": "queue+index"
     }
   ],
   "risks": [
-    "Cluster `goliardia-culturismo` già 2/8 negli ultimi publish — variare angolo o fare refresh articolo esistente",
-    "Cluster `tecnico-bodybuilding` già 2/8 negli ultimi publish — variare angolo o fare refresh articolo esistente"
+    "Cluster `tecnico-natural` già 2/8 negli ultimi publish — variare angolo o fare refresh articolo esistente",
+    "Cluster `goliardia-culturismo` già 2/8 negli ultimi publish — variare angolo o fare refresh articolo esistente"
   ]
 }
