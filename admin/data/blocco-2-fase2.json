@@ -8,7 +8,7 @@
   "settimane": 13,
   "frequenza": "4 allenamenti/settimana",
   "durataSeduta": "90-100 minuti",
-  "guida": "Blocco forza (PI: si progetta dal picco indietro). Rotazione vs Blocco 1: panca piana (A1), squat mp * (B1), lat neutra * (A2), trap bar * (B2). Fondamentali * gambe: sett. 11–12 = **4 rep** a carico massimo del blocco. Fondamentali * parte alta (panca piana A1, lat neutra A2): sempre 6 rep. Accessori 6–8. Deload sett. 13 prima di Fase 3 (8 rep).",
+  "guida": "Blocco forza (PI: si progetta dal picco indietro). Rotazione vs Blocco 1: panca piana (A1), squat mp * (B1), rematore T-bar * (A2), trap bar * (B2). Fondamentali * gambe: sett. 11–12 = **4 rep** a carico massimo del blocco. Fondamentali * parte alta (panca piana A1, rematore T-bar A2): sempre 6 rep. Accessori 6–8. Deload sett. 13 prima di Fase 3 (8 rep).",
   "schedaIntro": "4 allenamenti/settimana (A1, B1, A2, B2). Unico mesociclo con kg massimi sui * — picco **4 rep** sett. 11–12 solo sui * gambe (PI forza); parte alta sempre 6 rep. RIR 1–2, recuperi 150–180 s sui fondamentali.",
   "rotazioneDaFase1": "~30% esercizi sostituiti · fondamentali * cambiati su A1, B1, A2",
   "periodizzazione": [
@@ -110,7 +110,7 @@
     "glutei": 11,
     "polpacci": 16,
     "bicipitiDiretti": 7,
-    "note": "Petto 2×/settimana: A1 piana * + chest press · A2 inclinata manubri 4×6-8. Fondamentali *: piana A1, squat mp B1, lat neutra A2, trap bar B2. Picco 4 rep sett. 11–12 solo gambe; parte alta sempre 6 rep."
+    "note": "Petto 2×/settimana: A1 piana * + chest press · A2 inclinata manubri 4×6-8. Fondamentali *: piana A1, squat mp B1, rematore T-bar A2, trap bar B2. Picco 4 rep sett. 11–12 solo gambe; parte alta sempre 6 rep."
   },
   "guidaOperativa": {
     "titolo": "Metodo Blocco 2 — tensione, forza, rotazione",
@@ -255,7 +255,7 @@
       {
         "gruppo": "Schiena",
         "serie": 14,
-        "note": "A1 lat+rematore · A2 lat neutra * + pulley"
+        "note": "A1 trazioni + rematore · A2 rematore T-bar * + pulley basso"
       },
       {
         "gruppo": "Spalle anteriori",
@@ -473,10 +473,10 @@
           "✓ Discesa ai manubri al livello clavicole, gomiti ~45°",
           "✓ Spinta in alto senza far toccare i pesi in cima"
         ],
-        "Lat machine": [
-          "✓ Cosce bloccate, petto alto, presa larga",
-          "✓ Deprime le scapole prima di iniziare la trazione",
-          "✓ Tira la sbarra al petto alto, gomiti verso il basso"
+        "Trazioni a presa larga": [
+          "Presa larga, busto stabile.",
+          "Porta il petto verso la sbarra senza slancio.",
+          "Scendi in modo controllato."
         ],
         "Rematore bilanciere": [
           "✓ Busto inclinato ~45°, schiena neutra, core contratto",
@@ -716,30 +716,30 @@
           "note": "Frequenza petto 2×/settimana — inclinata in A2 mentre A1 va di piana * · 4×6-8 accessorio, non è il *"
         },
         {
-          "nome": "Lat machine presa neutra",
+          "nome": "Rematore T-bar (landmine)",
           "gruppo": "Schiena",
           "serie": 4,
           "ripetizioni": "6 (sett. 1–12) · sett. 13 deload",
           "tempo": "3-1-X-1",
-          "recupero": "150 sec",
+          "recupero": "180 sec",
           "progressione": "Progressione principale *",
-          "rir": "1-2 (sett. 13: RIR 4)",
-          "figura": "fig-lat",
+          "rir": "2 (sett. 13: RIR 4)",
+          "figura": "fig-tbar-landmine",
           "progressionePrincipale": true,
-          "note": "Esercizio principale schiena A2 — progressione a carico fisso · presa neutra, angolo diverso da lat larga Fase 1"
+          "note": "Lavoro principale per lo spessore. Perno ben ancorato."
         },
         {
-          "nome": "Pulley basso",
+          "nome": "Pulley basso (variante spessore)",
           "gruppo": "Schiena",
           "serie": 3,
-          "ripetizioni": "6",
+          "ripetizioni": "8",
           "tempo": "3-1-X-1",
-          "recupero": "120 sec",
-          "progressione": "Trazione orizzontale cavi — sostituisce rematore/trazioni alternati",
-          "rir": "1-2",
-          "figura": "fig-generic",
+          "recupero": "180 sec",
+          "progressione": "Trazione orizzontale ai cavi, più leggera",
+          "rir": "2",
+          "figura": "fig-pulley-basso",
           "progressionePrincipale": false,
-          "note": "Trazione orizzontale cavi — sostituisce rematore/trazioni alternati"
+          "note": "Più leggero del T-bar. Fermo di 1 s in chiusura."
         },
         {
           "nome": "Lento avanti con manubri seduto",
@@ -826,17 +826,13 @@
           "✓ Polsi neutri, spalle basse",
           "✓ Stesso schema di A1 per coerenza del deltoide laterale"
         ],
-        "Lat machine": [
-          "✓ Presa larga, cosce bloccate sotto i cuscinetti",
-          "✓ Deprime le scapole prima di tirare",
-          "✓ Sbarra al petto alto, squeeze 1 sec",
-          "✓ Risalita lenta senza slancio"
+        "Rematore T-bar (landmine)": [
+          "Fissa il bilanciere a un perno landmine stabile.",
+          "Tieni il busto fermo e tira senza slancio."
         ],
-        "Rematore/Trazioni": [
-          "✓ Rematore: busto ~45°, squeeze scapole in chiusura",
-          "✓ Trazioni: presa larga, petto verso la sbarra",
-          "✓ Alterna tra le sedute — stesso volume, angolo diverso",
-          "✓ RIR 1 su entrambe le varianti"
+        "Pulley basso (variante spessore)": [
+          "Gomiti leggermente aperti, senza sollevare le spalle.",
+          "Fermo di 1 secondo in chiusura e ritorno controllato."
         ],
         "Reverse Pec Deck": [
           "✓ Petto appoggiato al supporto, braccia parallele al pavimento",
@@ -1197,10 +1193,10 @@
               "✓ Discesa ai manubri al livello clavicole, gomiti ~45°",
               "✓ Spinta in alto senza far toccare i pesi in cima"
             ],
-            "Lat machine": [
-              "✓ Cosce bloccate, petto alto, presa larga",
-              "✓ Deprime le scapole prima di iniziare la trazione",
-              "✓ Tira la sbarra al petto alto, gomiti verso il basso"
+            "Trazioni a presa larga": [
+              "Presa larga, busto stabile.",
+              "Porta il petto verso la sbarra senza slancio.",
+              "Scendi in modo controllato."
             ],
             "Rematore bilanciere": [
               "✓ Busto inclinato ~45°, schiena neutra, core contratto",
@@ -1440,30 +1436,30 @@
               "note": "Frequenza petto 2×/settimana — inclinata in A2 mentre A1 va di piana * · 4×6-8 accessorio, non è il *"
             },
             {
-              "nome": "Lat machine presa neutra",
+              "nome": "Rematore T-bar (landmine)",
               "gruppo": "Schiena",
               "serie": 4,
               "ripetizioni": "6",
               "tempo": "3-1-X-1",
-              "recupero": "150 sec",
+              "recupero": "180 sec",
               "progressione": "Progressione principale *",
-              "rir": "1-2 (sett. 13: RIR 4)",
-              "figura": "fig-lat",
+              "rir": "2",
+              "figura": "fig-tbar-landmine",
               "progressionePrincipale": true,
-              "note": "Esercizio principale schiena A2 — progressione a carico fisso · presa neutra, angolo diverso da lat larga Fase 1"
+              "note": "Lavoro principale per lo spessore. Perno ben ancorato."
             },
             {
-              "nome": "Pulley basso",
+              "nome": "Pulley basso (variante spessore)",
               "gruppo": "Schiena",
               "serie": 3,
-              "ripetizioni": "6",
+              "ripetizioni": "8",
               "tempo": "3-1-X-1",
-              "recupero": "120 sec",
-              "progressione": "Trazione orizzontale cavi — sostituisce rematore/trazioni alternati",
-              "rir": "1-2",
-              "figura": "fig-generic",
+              "recupero": "180 sec",
+              "progressione": "Trazione orizzontale ai cavi, più leggera",
+              "rir": "2",
+              "figura": "fig-pulley-basso",
               "progressionePrincipale": false,
-              "note": "Trazione orizzontale cavi — sostituisce rematore/trazioni alternati"
+              "note": "Più leggero del T-bar. Fermo di 1 s in chiusura."
             },
             {
               "nome": "Lento avanti con manubri seduto",
@@ -1550,17 +1546,13 @@
               "✓ Polsi neutri, spalle basse",
               "✓ Stesso schema di A1 per coerenza del deltoide laterale"
             ],
-            "Lat machine": [
-              "✓ Presa larga, cosce bloccate sotto i cuscinetti",
-              "✓ Deprime le scapole prima di tirare",
-              "✓ Sbarra al petto alto, squeeze 1 sec",
-              "✓ Risalita lenta senza slancio"
+            "Rematore T-bar (landmine)": [
+              "Fissa il bilanciere a un perno landmine stabile.",
+              "Tieni il busto fermo e tira senza slancio."
             ],
-            "Rematore/Trazioni": [
-              "✓ Rematore: busto ~45°, squeeze scapole in chiusura",
-              "✓ Trazioni: presa larga, petto verso la sbarra",
-              "✓ Alterna tra le sedute — stesso volume, angolo diverso",
-              "✓ RIR 1 su entrambe le varianti"
+            "Pulley basso (variante spessore)": [
+              "Gomiti leggermente aperti, senza sollevare le spalle.",
+              "Fermo di 1 secondo in chiusura e ritorno controllato."
             ],
             "Reverse Pec Deck": [
               "✓ Petto appoggiato al supporto, braccia parallele al pavimento",
@@ -1916,10 +1908,10 @@
               "✓ Discesa ai manubri al livello clavicole, gomiti ~45°",
               "✓ Spinta in alto senza far toccare i pesi in cima"
             ],
-            "Lat machine": [
-              "✓ Cosce bloccate, petto alto, presa larga",
-              "✓ Deprime le scapole prima di iniziare la trazione",
-              "✓ Tira la sbarra al petto alto, gomiti verso il basso"
+            "Trazioni a presa larga": [
+              "Presa larga, busto stabile.",
+              "Porta il petto verso la sbarra senza slancio.",
+              "Scendi in modo controllato."
             ],
             "Rematore bilanciere": [
               "✓ Busto inclinato ~45°, schiena neutra, core contratto",
@@ -2159,30 +2151,30 @@
               "note": "Frequenza petto 2×/settimana — inclinata in A2 mentre A1 va di piana * · 4×6-8 accessorio, non è il *"
             },
             {
-              "nome": "Lat machine presa neutra",
+              "nome": "Rematore T-bar (landmine)",
               "gruppo": "Schiena",
               "serie": 4,
               "ripetizioni": "6",
               "tempo": "3-1-X-1",
-              "recupero": "150 sec",
+              "recupero": "180 sec",
               "progressione": "Progressione principale *",
-              "rir": "1-2 (sett. 13: RIR 4)",
-              "figura": "fig-lat",
+              "rir": "2",
+              "figura": "fig-tbar-landmine",
               "progressionePrincipale": true,
-              "note": "Esercizio principale schiena A2 — progressione a carico fisso · presa neutra, angolo diverso da lat larga Fase 1"
+              "note": "Lavoro principale per lo spessore. Perno ben ancorato."
             },
             {
-              "nome": "Pulley basso",
+              "nome": "Pulley basso (variante spessore)",
               "gruppo": "Schiena",
               "serie": 3,
-              "ripetizioni": "6-8",
+              "ripetizioni": "8",
               "tempo": "3-1-X-1",
-              "recupero": "120 sec",
-              "progressione": "Trazione orizzontale cavi — sostituisce rematore/trazioni alternati",
-              "rir": "1-2",
-              "figura": "fig-generic",
+              "recupero": "180 sec",
+              "progressione": "Trazione orizzontale ai cavi, più leggera",
+              "rir": "2",
+              "figura": "fig-pulley-basso",
               "progressionePrincipale": false,
-              "note": "Trazione orizzontale cavi — sostituisce rematore/trazioni alternati"
+              "note": "Più leggero del T-bar. Fermo di 1 s in chiusura."
             },
             {
               "nome": "Lento avanti con manubri seduto",
@@ -2269,17 +2261,13 @@
               "✓ Polsi neutri, spalle basse",
               "✓ Stesso schema di A1 per coerenza del deltoide laterale"
             ],
-            "Lat machine": [
-              "✓ Presa larga, cosce bloccate sotto i cuscinetti",
-              "✓ Deprime le scapole prima di tirare",
-              "✓ Sbarra al petto alto, squeeze 1 sec",
-              "✓ Risalita lenta senza slancio"
+            "Rematore T-bar (landmine)": [
+              "Fissa il bilanciere a un perno landmine stabile.",
+              "Tieni il busto fermo e tira senza slancio."
             ],
-            "Rematore/Trazioni": [
-              "✓ Rematore: busto ~45°, squeeze scapole in chiusura",
-              "✓ Trazioni: presa larga, petto verso la sbarra",
-              "✓ Alterna tra le sedute — stesso volume, angolo diverso",
-              "✓ RIR 1 su entrambe le varianti"
+            "Pulley basso (variante spessore)": [
+              "Gomiti leggermente aperti, senza sollevare le spalle.",
+              "Fermo di 1 secondo in chiusura e ritorno controllato."
             ],
             "Reverse Pec Deck": [
               "✓ Petto appoggiato al supporto, braccia parallele al pavimento",
@@ -2635,10 +2623,10 @@
               "✓ Discesa ai manubri al livello clavicole, gomiti ~45°",
               "✓ Spinta in alto senza far toccare i pesi in cima"
             ],
-            "Lat machine": [
-              "✓ Cosce bloccate, petto alto, presa larga",
-              "✓ Deprime le scapole prima di iniziare la trazione",
-              "✓ Tira la sbarra al petto alto, gomiti verso il basso"
+            "Trazioni a presa larga": [
+              "Presa larga, busto stabile.",
+              "Porta il petto verso la sbarra senza slancio.",
+              "Scendi in modo controllato."
             ],
             "Rematore bilanciere": [
               "✓ Busto inclinato ~45°, schiena neutra, core contratto",
@@ -2878,30 +2866,30 @@
               "note": "Frequenza petto 2×/settimana — inclinata in A2 mentre A1 va di piana * · 4×6-8 accessorio, non è il *"
             },
             {
-              "nome": "Lat machine presa neutra",
+              "nome": "Rematore T-bar (landmine)",
               "gruppo": "Schiena",
               "serie": 4,
               "ripetizioni": "6",
               "tempo": "3-1-X-1",
-              "recupero": "150 sec",
+              "recupero": "180 sec",
               "progressione": "Progressione principale *",
-              "rir": "1-2 (sett. 13: RIR 4)",
-              "figura": "fig-lat",
+              "rir": "2",
+              "figura": "fig-tbar-landmine",
               "progressionePrincipale": true,
-              "note": "Esercizio principale schiena A2 — progressione a carico fisso · presa neutra, angolo diverso da lat larga Fase 1"
+              "note": "Lavoro principale per lo spessore. Perno ben ancorato."
             },
             {
-              "nome": "Pulley basso",
+              "nome": "Pulley basso (variante spessore)",
               "gruppo": "Schiena",
               "serie": 3,
-              "ripetizioni": "6-8",
+              "ripetizioni": "8",
               "tempo": "3-1-X-1",
-              "recupero": "120 sec",
-              "progressione": "Trazione orizzontale cavi — sostituisce rematore/trazioni alternati",
-              "rir": "1-2",
-              "figura": "fig-generic",
+              "recupero": "180 sec",
+              "progressione": "Trazione orizzontale ai cavi, più leggera",
+              "rir": "2",
+              "figura": "fig-pulley-basso",
               "progressionePrincipale": false,
-              "note": "Trazione orizzontale cavi — sostituisce rematore/trazioni alternati"
+              "note": "Più leggero del T-bar. Fermo di 1 s in chiusura."
             },
             {
               "nome": "Lento avanti con manubri seduto",
@@ -2988,17 +2976,13 @@
               "✓ Polsi neutri, spalle basse",
               "✓ Stesso schema di A1 per coerenza del deltoide laterale"
             ],
-            "Lat machine": [
-              "✓ Presa larga, cosce bloccate sotto i cuscinetti",
-              "✓ Deprime le scapole prima di tirare",
-              "✓ Sbarra al petto alto, squeeze 1 sec",
-              "✓ Risalita lenta senza slancio"
+            "Rematore T-bar (landmine)": [
+              "Fissa il bilanciere a un perno landmine stabile.",
+              "Tieni il busto fermo e tira senza slancio."
             ],
-            "Rematore/Trazioni": [
-              "✓ Rematore: busto ~45°, squeeze scapole in chiusura",
-              "✓ Trazioni: presa larga, petto verso la sbarra",
-              "✓ Alterna tra le sedute — stesso volume, angolo diverso",
-              "✓ RIR 1 su entrambe le varianti"
+            "Pulley basso (variante spessore)": [
+              "Gomiti leggermente aperti, senza sollevare le spalle.",
+              "Fermo di 1 secondo in chiusura e ritorno controllato."
             ],
             "Reverse Pec Deck": [
               "✓ Petto appoggiato al supporto, braccia parallele al pavimento",
@@ -3355,10 +3339,10 @@
               "✓ Discesa ai manubri al livello clavicole, gomiti ~45°",
               "✓ Spinta in alto senza far toccare i pesi in cima"
             ],
-            "Lat machine": [
-              "✓ Cosce bloccate, petto alto, presa larga",
-              "✓ Deprime le scapole prima di iniziare la trazione",
-              "✓ Tira la sbarra al petto alto, gomiti verso il basso"
+            "Trazioni a presa larga": [
+              "Presa larga, busto stabile.",
+              "Porta il petto verso la sbarra senza slancio.",
+              "Scendi in modo controllato."
             ],
             "Rematore bilanciere": [
               "✓ Busto inclinato ~45°, schiena neutra, core contratto",
@@ -3598,30 +3582,30 @@
               "note": "Frequenza petto 2×/settimana — inclinata in A2 mentre A1 va di piana * · 4×6-8 accessorio, non è il *"
             },
             {
-              "nome": "Lat machine presa neutra",
+              "nome": "Rematore T-bar (landmine)",
               "gruppo": "Schiena",
               "serie": 4,
               "ripetizioni": "6",
               "tempo": "3-1-X-1",
-              "recupero": "150 sec",
+              "recupero": "180 sec",
               "progressione": "Progressione principale *",
-              "rir": "1-2 (sett. 13: RIR 4)",
-              "figura": "fig-lat",
+              "rir": "2",
+              "figura": "fig-tbar-landmine",
               "progressionePrincipale": true,
-              "note": "Esercizio principale schiena A2 — progressione a carico fisso · presa neutra, angolo diverso da lat larga Fase 1"
+              "note": "Lavoro principale per lo spessore. Perno ben ancorato."
             },
             {
-              "nome": "Pulley basso",
+              "nome": "Pulley basso (variante spessore)",
               "gruppo": "Schiena",
               "serie": 3,
-              "ripetizioni": "6-8",
+              "ripetizioni": "8",
               "tempo": "3-1-X-1",
-              "recupero": "120 sec",
-              "progressione": "Trazione orizzontale cavi — sostituisce rematore/trazioni alternati",
-              "rir": "1-2",
-              "figura": "fig-generic",
+              "recupero": "180 sec",
+              "progressione": "Trazione orizzontale ai cavi, più leggera",
+              "rir": "2",
+              "figura": "fig-pulley-basso",
               "progressionePrincipale": false,
-              "note": "Trazione orizzontale cavi — sostituisce rematore/trazioni alternati"
+              "note": "Più leggero del T-bar. Fermo di 1 s in chiusura."
             },
             {
               "nome": "Lento avanti con manubri seduto",
@@ -3708,17 +3692,13 @@
               "✓ Polsi neutri, spalle basse",
               "✓ Stesso schema di A1 per coerenza del deltoide laterale"
             ],
-            "Lat machine": [
-              "✓ Presa larga, cosce bloccate sotto i cuscinetti",
-              "✓ Deprime le scapole prima di tirare",
-              "✓ Sbarra al petto alto, squeeze 1 sec",
-              "✓ Risalita lenta senza slancio"
+            "Rematore T-bar (landmine)": [
+              "Fissa il bilanciere a un perno landmine stabile.",
+              "Tieni il busto fermo e tira senza slancio."
             ],
-            "Rematore/Trazioni": [
-              "✓ Rematore: busto ~45°, squeeze scapole in chiusura",
-              "✓ Trazioni: presa larga, petto verso la sbarra",
-              "✓ Alterna tra le sedute — stesso volume, angolo diverso",
-              "✓ RIR 1 su entrambe le varianti"
+            "Pulley basso (variante spessore)": [
+              "Gomiti leggermente aperti, senza sollevare le spalle.",
+              "Fermo di 1 secondo in chiusura e ritorno controllato."
             ],
             "Reverse Pec Deck": [
               "✓ Petto appoggiato al supporto, braccia parallele al pavimento",

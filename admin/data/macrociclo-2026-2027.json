@@ -385,7 +385,7 @@
       "settimane": 13,
       "rir": "sett. 1-2: 3-2 · sett. 3-6: 2 · sett. 7-8: 2 · sett. 9-10: 1-2 · sett. 11-12: 1-2 · sett. 13: 4-5",
       "obiettivo": "4 allenamenti/settimana (A1, B1, A2, B2). Unico mesociclo con kg massimi sui * — picco **4 rep** sett. 11–12 solo sui * gambe (PI forza); parte alta sempre 6 rep. RIR 1–2, recuperi 150–180 s sui fondamentali.",
-      "guida": "Blocco forza (PI: si progetta dal picco indietro). Rotazione vs Blocco 1: panca piana (A1), squat mp * (B1), lat neutra * (A2), trap bar * (B2). Fondamentali * gambe: sett. 11–12 = **4 rep** a carico massimo del blocco. Fondamentali * parte alta (panca piana A1, lat neutra A2): sempre 6 rep. Accessori 6–8. Deload sett. 13 prima di Fase 3 (8 rep).",
+      "guida": "Blocco forza (PI: si progetta dal picco indietro). Rotazione vs Blocco 1: panca piana (A1), squat mp * (B1), rematore T-bar * (A2), trap bar * (B2). Fondamentali * gambe: sett. 11–12 = **4 rep** a carico massimo del blocco. Fondamentali * parte alta (panca piana A1, rematore T-bar A2): sempre 6 rep. Accessori 6–8. Deload sett. 13 prima di Fase 3 (8 rep).",
       "schedaIntro": "4 allenamenti/settimana (A1, B1, A2, B2). Unico mesociclo con kg massimi sui * — picco **4 rep** sett. 11–12 solo sui * gambe (PI forza); parte alta sempre 6 rep. RIR 1–2, recuperi 150–180 s sui fondamentali.",
       "rotazione": "~30% esercizi sostituiti · fondamentali * cambiati su A1, B1, A2",
       "sessioni": {
@@ -583,28 +583,28 @@
               "note": "Frequenza petto 2×/settimana — inclinata in A2 mentre A1 va di piana * · Frequenza petto 2×/settimana — inclinata in A2 mentre A1 va di piana * · 4×6-8 accessorio, non è il *"
             },
             {
-              "nome": "Lat machine presa neutra",
+              "nome": "Rematore T-bar (landmine)",
               "gruppo": "Schiena",
               "serie": 4,
               "ripetizioni": "6 (sett. 1–12) · sett. 13 deload",
               "peso": "—",
-              "recupero": "150 sec",
-              "rir": "1-2 (sett. 13: RIR 4)",
+              "recupero": "180 sec",
+              "rir": "2 (sett. 13: RIR 4)",
               "tempo": "3-1-X-1",
               "progressione": true,
-              "note": "Progressione principale * · Esercizio principale schiena A2 — progressione a carico fisso · presa neutra, angolo diverso da lat larga Fase 1"
+              "note": "Lavoro principale per lo spessore. Perno ben ancorato."
             },
             {
-              "nome": "Pulley basso",
+              "nome": "Pulley basso (variante spessore)",
               "gruppo": "Schiena",
               "serie": 3,
-              "ripetizioni": "6-8",
+              "ripetizioni": "8",
               "peso": "—",
-              "recupero": "120 sec",
-              "rir": "1-2",
+              "recupero": "180 sec",
+              "rir": "2",
               "tempo": "3-1-X-1",
               "progressione": false,
-              "note": "Trazione orizzontale cavi — sostituisce rematore/trazioni alternati · Trazione orizzontale cavi — sostituisce rematore/trazioni alternati"
+              "note": "Più leggero del T-bar. Fermo di 1 s in chiusura."
             },
             {
               "nome": "Lento avanti con manubri seduto",

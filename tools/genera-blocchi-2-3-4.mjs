@@ -30,6 +30,7 @@ const FIGURA_BY_KEY = {
   alzate: "fig-alzate",
   lat: "fig-lat",
   trazion: "fig-pullup",
+  "t-bar (landmine)": "fig-tbar-landmine",
   rematore: "fig-rematore",
   polpacci: "fig-polpacci",
   pressa: "fig-pressa",
@@ -83,7 +84,7 @@ function macroExToBlocco(ex) {
     recupero: ex.recupero || "90 sec",
     progressione: ex.progressione === true ? "Progressione principale *" : ex.note?.split(" · ")[0] || "",
     rir: ex.rir || "1-2",
-    figura: figuraFor(ex.nome),
+    figura: ex.figura || figuraFor(ex.nome),
     progressionePrincipale: ex.progressione === true,
     note: ex.note || "",
   };
@@ -94,12 +95,16 @@ function sessionsFromFase(fase) {
   for (const key of ["a1", "b1", "a2", "b2"]) {
     const src = fase.sessioni[key];
     const tpl = template.sessioni[key];
+    const sostituzioni = src.sostituzioniFocusTecnico || {};
     out[key] = {
       codice: tpl.codice,
       nome: src.nome.replace(/^[A-Z]\d\s*[·•]\s*/i, "").replace(/^\*\s*/g, ""),
       priorita: tpl.priorita,
       esercizi: src.esercizi.map(macroExToBlocco),
-      focusTecnico: tpl.focusTecnico,
+      focusTecnico: Object.fromEntries(Object.entries(tpl.focusTecnico || {}).map(([name, cue]) => {
+        const nuova = Object.hasOwn(sostituzioni, name) ? sostituzioni[name] : null;
+        return nuova ? [nuova.nome, nuova.cue] : [name, cue];
+      })),
       volumeSeduta: tpl.volumeSeduta,
       notaComplementare: tpl.notaComplementare,
     };
@@ -153,11 +158,11 @@ const META = {
       glutei: 11,
       polpacci: 16,
       bicipitiDiretti: 7,
-      note: "Petto 2×/settimana: A1 piana * + chest press · A2 inclinata manubri 4×6-8. Fondamentali *: piana A1, squat mp B1, lat neutra A2, trap bar B2. Picco 4 rep sett. 11–12.",
+      note: "Petto 2×/settimana: A1 piana * + chest press · A2 inclinata manubri 4×6-8. Fondamentali *: piana A1, squat mp B1, rematore T-bar A2, trap bar B2. Picco 4 rep sett. 11–12 solo gambe; parte alta sempre 6 rep.",
     },
     volumeSettimanaleFinale: [
       { gruppo: "Petto", serie: 11, note: "A1 piana * + chest press · A2 inclinata manubri 4×6-8" },
-      { gruppo: "Schiena", serie: 14, note: "A1 lat+rematore · A2 lat neutra * + pulley" },
+      { gruppo: "Schiena", serie: 14, note: "A1 trazioni + rematore · A2 rematore T-bar * + pulley basso" },
       { gruppo: "Spalle anteriori", serie: 14, note: "Lento A2 + overlap pressing" },
       { gruppo: "Spalle laterali", serie: 6, note: "A1 + A2 alzate" },
       { gruppo: "Deltoide posteriore", serie: 3, note: "A2 reverse pec deck" },
@@ -384,7 +389,10 @@ function cloneSessioniForPeriod(blocco, repStar) {
       priorita: s.priorita,
       esercizi: s.esercizi.map((ex) => ({
         ...ex,
-        ripetizioni: ex.progressionePrincipale ? repStar : stripWaveReps(ex.ripetizioni),
+        ripetizioni: ex.nome === "Rematore T-bar (landmine)"
+          ? ex.ripetizioni.split(" (")[0]
+          : ex.progressionePrincipale ? repStar : stripWaveReps(ex.ripetizioni),
+        rir: ex.nome === "Rematore T-bar (landmine)" ? ex.rir.split(" (")[0] : ex.rir,
       })),
       focusTecnico: s.focusTecnico,
       volumeSeduta: s.volumeSeduta,

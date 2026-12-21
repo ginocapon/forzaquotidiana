@@ -198,6 +198,18 @@
   <path class="fx-arrow" d="M96 74 96 48M91 54l5-6 5 6"/>
 </symbol>
 
+<symbol id="fig-tbar-landmine" viewBox="0 0 120 120"><title>Rematore T-bar con perno landmine</title>
+  <path class="fx-floor" d="M10 112h100"/>
+  <path class="fx-frame" d="M13 111h24m-13 0v-7"/>
+  <path class="fx-equip" d="M24 104 102 68"/>
+  <path class="fx-equip" d="M84 77v-9"/>
+  <rect class="fx-plate" x="94" y="59" width="8" height="23" rx="2.5" transform="rotate(-24 98 70)"/>
+  <path class="fx-target" d="M66 49 82 43"/>
+  <path class="fx-body" d="M54 56 87 42m-33 14-9 25 15 27h8M86 44 74 57l10 11"/>
+  <circle class="fx-head" cx="96" cy="35" r="7"/>
+  <path class="fx-arrow" d="M111 70V51m-4 5 4-5 4 5"/>
+</symbol>
+
 <symbol id="fig-trazioni" viewBox="0 0 120 120"><title>Trazioni alla sbarra</title>
   <path class="fx-frame" d="M16 14v20M104 14v20M16 16h88"/>
   <path class="fx-equip" d="M28 20h64"/>

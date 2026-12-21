@@ -550,5 +550,21 @@
     "setup": "Linea corpo neutra, addome contratto.",
     "movimento": "45-60 sec per posizione, aumenta progressivamente.",
     "errori": "Bacino che cede."
+  },
+  "Rematore T-bar (landmine)": {
+    "figura": "fig-tbar-landmine",
+    "primario": "Schiena",
+    "secondario": "Bicipiti",
+    "setup": "Usa un perno landmine ben fissato.",
+    "movimento": "Remata a busto fermo, senza strappi.",
+    "errori": "Sollevare il busto per dare slancio."
+  },
+  "Pulley basso (variante spessore)": {
+    "figura": "fig-pulley-basso",
+    "primario": "Schiena",
+    "secondario": "Bicipiti",
+    "setup": "Gomiti leggermente aperti.",
+    "movimento": "Avvicina le scapole e controlla il ritorno.",
+    "errori": "Slancio col busto."
   }
 }
