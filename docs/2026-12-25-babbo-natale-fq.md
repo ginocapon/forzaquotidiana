@@ -1,0 +1,8 @@
+# 25 dicembre 2026: Babbo Natale su Forza Quotidiana
+
+- Richiesta: una riflessione di Natale nel Diario e un cappello natalizio sulla foto principale della home per almeno quindici giorni. La riflessione rimane nel Diario dopo le feste.
+- Base e backup locale: `e53082d`; ramo `backup-pre-natale-fq-20261225`. L’immagine originale della home e i relativi riferimenti di condivisione social non sono stati modificati. Il ritocco del cappello è in un WebP proprio; la foto sottostante è rimasta identica al di fuori della zona del cappello.
+- Durata: con pubblicazione il 26 dicembre, la variante resta selezionata fino al termine del 10 gennaio 2027, ora italiana. Dalle 00:00 dell’11 gennaio la home mostra la foto originale su ogni nuova apertura. Con JavaScript disattivato o se il WebP stagionale non si carica, resta la foto originale. Se la pubblicazione slitta oltre il 26 dicembre, aggiornare il termine prima di pubblicare per garantire almeno quindici giorni.
+- File: `index.html`, `img/hero/gino-locker-babbo-natale-2026.webp`, pagina del Diario `babbo-natale-allenamento-feste`, tre figure, indice del Diario, `sitemap.xml`, `llms.txt`, `data/site-stats.json` e `data/editorial-memory.json`.
+- Controlli pre-pubblicazione: anteprima prima/dopo da 390 e 1280 px, pagina articolo, conteggio/indice, controllo duplicati, title e meta, audit foto, riferimenti e simulazione del ritorno alla foto normale. Le immagini generate o ritoccate sono marcate «Foto AI».
+- Dopo il deploy: verificare home e targhetta, nuovo articolo e indice. Per annullare prima del termine, ripristinare solo la modifica stagionale in `index.html`; mantenere l’articolo e non riportare indietro modifiche non collegate.
