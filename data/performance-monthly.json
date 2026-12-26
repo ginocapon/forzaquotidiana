@@ -164,7 +164,7 @@
     {
       "month": "2026-12",
       "label": "dicembre 2026",
-      "sessioni_totali": 12,
+      "sessioni_totali": 13,
       "sessioni_con_export": 7,
       "durata_totale_sec": 34956,
       "durata_totale": "09:42:36",
@@ -186,7 +186,8 @@
         "2026-12-16-b1",
         "2026-12-18-a2",
         "2026-12-19-b2",
-        "2026-12-21-a1"
+        "2026-12-21-a1",
+        "2026-12-24-b1"
       ],
       "in_trimestre": false
     }

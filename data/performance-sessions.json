@@ -3872,6 +3872,55 @@
         "anaerobic_label": "Medio"
       },
       "durata_device": "01:43:46.42"
+    },
+    {
+      "id": "2026-12-24-b1",
+      "date": "2026-12-24",
+      "time": "11:56",
+      "datetime": "2026-12-24T11:56",
+      "scheda_label": "B1?",
+      "month": "2026-12",
+      "durata": null,
+      "durata_sec": null,
+      "durata_device": "04:37:30.27",
+      "recupero": "45:00,17",
+      "recupero_sec": 2700,
+      "gruppi": 23,
+      "fc_media": 91,
+      "fc_max": 150,
+      "calorie": null,
+      "calorie_device": 1461,
+      "carico": 133,
+      "partial": true,
+      "zones": {
+        "vo2": {
+          "pct": 0,
+          "time": "00:12"
+        },
+        "anaerobica": {
+          "pct": 7,
+          "time": "21:04"
+        },
+        "aerobica": {
+          "pct": 13,
+          "time": "36:10"
+        },
+        "intensiva": {
+          "pct": 10,
+          "time": "29:05"
+        },
+        "leggera": {
+          "pct": 23,
+          "time": "1:04:10"
+        }
+      },
+      "effect": {
+        "aerobic": 3.4,
+        "aerobic_label": "Buono",
+        "anaerobic": 3.2,
+        "anaerobic_label": "Buono"
+      },
+      "note": "Registrazione prolungata; durata effettiva non verificata. Esclusa dalle medie mensili di durata e dal modello di carico. B1 probabile in base alla mappa muscolare."
     }
   ]
 }
