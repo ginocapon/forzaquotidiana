@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-26",
+  "generated": "2026-12-31",
   "window_size": 8,
   "cluster_cap": 2,
   "mix_rule": {
@@ -10,23 +10,33 @@
     "per_week": 3
   },
   "site_snapshot": {
-    "diario_catalog_count": 39,
-    "sessions_documented": 65,
-    "site_stats_updated": "2026-10-02"
+    "diario_catalog_count": 40,
+    "sessions_documented": 66,
+    "site_stats_updated": "2027-01-01"
   },
   "tone_balance_last_window": {
-    "tecnico": 5,
-    "goliardico": 1,
+    "tecnico": 6,
+    "goliardico": 0,
     "riflessione": 2
   },
   "cluster_saturation": {
+    "tecnico-natural": 4,
     "riflessione-vita": 2,
-    "tecnico-natural": 3,
     "tecnico-recupero": 1,
-    "tecnico-cardio": 1,
-    "goliardia-culturismo": 1
+    "tecnico-cardio": 1
   },
   "recent": [
+    {
+      "slug": "detraining-quanta-forza-si-perde-2027",
+      "published_date": "2027-01-01",
+      "tone": "tecnico",
+      "tone_label": "Tecnico",
+      "cluster": "tecnico-natural",
+      "kw_primary": null,
+      "intent": null,
+      "fiction": false,
+      "source": "index"
+    },
     {
       "slug": "babbo-natale-allenamento-feste",
       "published_date": "2026-12-26",
@@ -103,21 +113,10 @@
       "intent": "Articolo tecnico in italiano su trend bodybuilding: FREAKOUT FRIDAY (Weekly Rant Thread) - September 18, 2026",
       "fiction": false,
       "source": "queue+index"
-    },
-    {
-      "slug": "when-want-compete-start-57-anni",
-      "published_date": "2026-09-25",
-      "tone": "goliardico",
-      "tone_label": "Goliardia",
-      "cluster": "goliardia-culturismo",
-      "kw_primary": "when want compete start",
-      "intent": "Angolo goliardico su trend: When did “I want to compete” start meaning “I need to take steroids”?",
-      "fiction": true,
-      "source": "queue+index"
     }
   ],
   "risks": [
-    "Cluster `riflessione-vita` già 2/8 negli ultimi publish — variare angolo o fare refresh articolo esistente",
-    "Cluster `tecnico-natural` già 3/8 negli ultimi publish — variare angolo o fare refresh articolo esistente"
+    "Cluster `tecnico-natural` già 4/8 negli ultimi publish — variare angolo o fare refresh articolo esistente",
+    "Cluster `riflessione-vita` già 2/8 negli ultimi publish — variare angolo o fare refresh articolo esistente"
   ]
 }
